@@ -1,6 +1,6 @@
 # AXIOSCAN v1.0
 ### Axios Supply Chain Attack Detector & Remediator
-**NEATLABS™  |  Security 360, LLC  |  SDVOSB**
+**NEATLABS™  |  Security 360, LLC  |  VOSB**
 
 ---
 
@@ -104,4 +104,4 @@ to your Desktop including: findings table, IOC reference, and the complete
 ---
 
 *AXIOSCAN is part of the NEATLABS™ tool portfolio.*
-*Security 360, LLC — Service-Disabled Veteran-Owned Small Business*
+*Security 360, LLC — Veteran-Owned Small Business*
