@@ -2,7 +2,7 @@
 """
 ╔══════════════════════════════════════════════════════════════════════════╗
 ║  AXIOSCAN v1.1  —  Axios Supply Chain Attack Detector & Remediator      ║
-║  NEATLABS™  |  Security 360, LLC  |  SDVOSB                             ║
+║  NEATLABS™  |  Security 360, LLC  |  VOSB                               ║
 ║  Incident: axios npm compromise — March 31, 2026                         ║
 ║  Affected: axios@1.14.1  |  axios@0.30.4  |  plain-crypto-js@4.2.1      ║
 ║  C2 Server: sfrclak.com:8000                                             ║
@@ -23,7 +23,7 @@ from pathlib import Path
 # ─── App Identity ─────────────────────────────────────────────────────────────
 APP_TITLE   = "AXIOSCAN"
 APP_VERSION = "v1.1"
-COMPANY     = "NEATLABS™  |  Security 360, LLC  |  SDVOSB"
+COMPANY     = "NEATLABS™  |  Security 360, LLC  |  VOSB"
 
 # ─── Threat Intel ─────────────────────────────────────────────────────────────
 AFFECTED_AXIOS = {"1.14.1", "0.30.4"}

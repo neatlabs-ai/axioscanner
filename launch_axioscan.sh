@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ╔══════════════════════════════════════════════════════════════════╗
 # ║  AXIOSCAN v1.1 — Linux / macOS Launcher                         ║
-# ║  NEATLABS™  |  Security 360, LLC  |  SDVOSB                     ║
+# ║  NEATLABS™  |  Security 360, LLC  |  VOSB                       ║
 # ╚══════════════════════════════════════════════════════════════════╝
 
 set -euo pipefail
